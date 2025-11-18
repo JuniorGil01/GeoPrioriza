@@ -1,11 +1,12 @@
 Package: GeoPrioriza
 Type: Package
-Title: What the Package Does (Title Case)
+Title: Automatiza o processo de construção e obtenção de áreas prioritárias para aplicação de serviços por pagamentos ambientais
+segundo a metodologia de Pacheco (2022)
 Version: 0.1.0
 Authors@R: c(
     person(
-      "Jane", "Doe",
-      email = "jane@example.com",
+      "Gilbert", "Junior",
+      email = "gilbert.junior@ufv.br",
       role = c("aut", "cre")
     )
   )
